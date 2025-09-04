@@ -34,7 +34,7 @@ function App() {
           id="about"
           className="section about"
           style={{
-            backgroundImage: `url('/world-map.jpg')`,
+            backgroundImage: `url(${process.env.PUBLIC_URL + "/world-map.jpg"})`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             backgroundRepeat: 'no-repeat'
@@ -42,7 +42,7 @@ function App() {
         >
           <div className="about-overlay">
             <img
-              src="/myprofile.jpg"
+              src={process.env.PUBLIC_URL + "/myprofile.jpg"}
               alt="Albert Muchai Gachuki"
               className="profile-pic"
             />
@@ -69,6 +69,29 @@ function App() {
                   <strong>Githunguri Water and Sanitation Company</strong><br />
                   GIS Intern<br />
                   June 2025 – Present
+                  <br /><br />
+                  <strong>Key works undertaken are;</strong>
+                  <ol>
+                    <li>Digitizing and updating water supply and sewer network maps in QGIS/PostGIS</li>
+                    <li>Managing and analyzing spatial datasets for customer connections and pipeline assets</li>
+                    <li>Supporting development of a GIS web portal for real-time asset monitoring</li>
+                    <li>Collecting and validating field data using mobile GIS applications</li>
+                    <li>Generating thematic maps and reports to support planning and decision-making</li>
+                  </ol>
+                </li>
+                <li>
+                  <strong>Survey of Kenya – Ruaraka</strong><br />
+                  Attachment<br />
+                  5 January 2024 – 4 April 2024
+                  <br /><br />
+                  <strong>Key works undertaken are;</strong> 
+                  <ol>
+                    <li>Assisting in cadastral survey and boundary re-establishment tasks</li>
+                    <li>Processing and updating survey plans and cadastral maps</li>
+                    <li>Collecting and verifying field data with total stations and GNSS equipment</li>
+                    <li>Digitizing parcel information into the national cadastral database</li>
+                    <li>Supporting preparation of survey reports and field sketches</li>
+                  </ol>
                 </li>
               </ul>
 
@@ -103,7 +126,7 @@ function App() {
           <div className="projects-grid">
             <div className="project-card">
               <img 
-                src="/mifugo.jpg" 
+                src={process.env.PUBLIC_URL + "/mifugo.jpg"}
                 alt="Mifugo App Screenshot"
                 className="project-image"
               />
@@ -118,10 +141,15 @@ function App() {
             </div>
 
             <div className="project-card">
+              <img 
+                src={process.env.PUBLIC_URL + "/spatialtemporal.jpg"}
+                alt="Mifugo App Screenshot"
+                className="project-image"
+              />
               <h3>Final Year Project</h3>
               <p>
-                Spatial-Temporal Modeling of Effects of Stormwater Drainage on Social Amenities Using HEC-RAS and Logistic Regression Model.
-                This project models flood impacts and urban infrastructure vulnerability in Nairobi CBD,
+                Spatial Temporal Modelling of Effects of Storm Water on Built-Up Areas Using HEC-RAS and Linear Regression Model – Case Study Ngong Basin, Nairobi.
+                This project models flood impacts and urban infrastructure vulnerability in Nairobi ,
                 providing valuable insights for sustainable urban planning.
               </p>
             </div>
